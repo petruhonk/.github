@@ -14,8 +14,8 @@
 
 ### Developer tools
 
-- **[SSHub](https://github.com/Petyok/SSHub)**: a keyboard-first terminal app for SSH hosts, tunnels and file transfers
-- **[omp-artifacts](https://github.com/Petyok/omp-artifacts)** and **[omp-monitors](https://github.com/Petyok/omp-monitors)**: extensions for the oh-my-pi coding agent
+- **[SSHub](https://github.com/petruhonk/SSHub)**: a keyboard-first terminal app for SSH hosts, tunnels and file transfers
+- **[omp-artifacts](https://github.com/petruhonk/omp-artifacts)** and **[omp-monitors](https://github.com/petruhonk/omp-monitors)**: extensions for the oh-my-pi coding agent
 
 ### Open models
 
